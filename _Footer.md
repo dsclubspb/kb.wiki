@@ -1,0 +1,1 @@
+[Resources](https://github.com/dsclubspb/kb/wiki/resourses)
