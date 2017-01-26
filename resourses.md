@@ -25,7 +25,7 @@ Art of data scienсe: https://goo.gl/cw49vv
 Exploratory data analysis with R: https://goo.gl/3elBZI
 
 ## Инструменты
-Инструменты для визуализации: dataviz.tools
+Инструменты для визуализации: https://dataviz.tools
 
 # Other
 Prezi.com - сервис для создания презентаций онлайн
