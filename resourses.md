@@ -21,12 +21,12 @@ https://www.goodreads.com/book/show/55881.Pattern_Recognition_and_Machine_Learni
 Курс на «Степике» про анализ данных: data.stepik.org/details — статистика, R, Питон, на русском
 
 ## Книги
-Art of data scienсe: https://goo.gl/cw49vv
+Art of data scienсe: https://goo.gl/cw49vv  
 Exploratory data analysis with R: https://goo.gl/3elBZI
 
 ## Инструменты
 Инструменты для визуализации: https://dataviz.tools
 
 # Other
-Prezi.com - сервис для создания презентаций онлайн
-https://prezi.com/user/ujengsqc0vxr/ - аккаунт Юры Волкова
+https://Prezi.com - сервис для создания презентаций онлайн
+  https://prezi.com/user/ujengsqc0vxr/ - аккаунт Юры Волкова
