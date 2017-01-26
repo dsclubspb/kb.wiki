@@ -16,6 +16,17 @@ http://datafest.ru/
 https://www.goodreads.com/book/show/15857489-machine-learning?from_search=true
 https://www.goodreads.com/book/show/55881.Pattern_Recognition_and_Machine_Learning
 
-## Other
+# Анализ данных
+## Курсы
+Курс на «Степике» про анализ данных: data.stepik.org/details — статистика, R, Питон, на русском
+
+## Книги
+Art of data scienсe: goo.gl/cw49vv
+Exploratory data analysis with R: goo.gl/3elBZI
+
+## Инструменты
+Инструменты для визуализации: dataviz.tools
+
+# Other
 Prezi.com - сервис для создания презентаций онлайн
 https://prezi.com/user/ujengsqc0vxr/ - аккаунт Юры Волкова
