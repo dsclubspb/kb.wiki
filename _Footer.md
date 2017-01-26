@@ -1,1 +1,1 @@
-[Resources](https://github.com/dsclubspb/kb/wiki/resourses)
+Нужно брать и делать! :)
