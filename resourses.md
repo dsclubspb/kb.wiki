@@ -4,10 +4,12 @@ https://www.dataquest.io/ - изучение data science через практ�
 
 ### Обзор актуальных соревнований по ML & DS:
 https://www.youtube.com/watch?v=vFY2rez41_g
-datafest3 translation: 
+
+### datafest
+datafest3: 
 https://events.yandex.ru/events/ds/10-11-sept-2016/
 
-### datafest4 11-12 февраля:
+datafest4 11-12 февраля:
 http://datafest.ru/
 
 ### Книги для изучения ML:
