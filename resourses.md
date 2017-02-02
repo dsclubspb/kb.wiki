@@ -1,6 +1,11 @@
 # Машинное обучение
 ## General
-https://www.dataquest.io/ - изучение data science через практику (квест), прямо из браузера
+https://www.dataquest.io/ - изучение data science через практику (квест), прямо из браузера  
+https://www.datacamp.com/ - практические курсы-туториалы по Python, R и Data Visualisation  
+https://www.coursera.org/specializations/machine-learning-data-analysis - специализация по машинному обучению и анализу данных от МФТИ  
+
+http://cotique.me/blog/ml-spec-recommendations - рекомендации Кати Демидовой для прохождения специализации от МФТИ  
+https://github.com/demidovakatya/vvedenie-mashinnoe-obuchenie - подборка ресурсов по машинному обучению от Кати Демидовой  
 
 ### Обзор актуальных соревнований по ML & DS:
 https://www.youtube.com/watch?v=vFY2rez41_g
